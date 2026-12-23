@@ -1518,3 +1518,22 @@ p { color: var(--text-medium); line-height: 1.75; }
   cursor: not-allowed;
   transform: none !important;
 }
+
+/* ============================================
+   TEMPORARY: HIDE PRODUCTS ENTRY POINTS
+   Remove this block to show Products again.
+   The catalog and product detail pages remain available by direct URL.
+   ============================================ */
+.nav-menu a[href="products.html"],
+.mobile-menu a[href="products.html"],
+.footer a[href="products.html"],
+.cta-buttons a[href="products.html"],
+.products-section {
+  display: none !important;
+}
+
+/* Hide entire list items to avoid empty gaps (modern browsers). */
+.nav-menu li:has(> a[href="products.html"]),
+.footer li:has(> a[href="products.html"]) {
+  display: none !important;
+}
